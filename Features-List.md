@@ -29,5 +29,5 @@ User when signed in is allowed to delete their tasks when needed.
 
 # Bonus Features
 
-## Color Theme??
-## AWS??
+Color Theme??
+AWS??
