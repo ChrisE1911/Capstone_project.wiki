@@ -12,13 +12,10 @@
 * User when signed in is allowed to read and click on their notebooks to see what notes are inside.
 * User when signed in is allowed to delete the notebooks no longer needed. The notebook will delete but the notes will not.
 
-## Reminders
+## Rich Text Editor
 
 
-* User when signed in is allowed to create a reminder on a task that will tag the task with a date the user chooses.
-* User when signed in is allowed to edit a reminder to a different date.
-* User when signed in is allowed to view their reminders to make sure if any changes are needed and info is correct.
-* User when signed in is allowed to delete the reminder if it is no longer needed.
+* User will be able to flash their creativity with their note and style it with different size, color, and font.
 
 ## Tasks
 * User when signed in is allowed to create tasks.
