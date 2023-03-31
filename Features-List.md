@@ -26,5 +26,5 @@
 
 # Bonus Features
 
-Color Theme??
-AWS??
+Color Theme...
+Search Feature...
