@@ -21,7 +21,7 @@
 * User when signed in is allowed to create tasks.
 * User when signed in is allowed to view their created tasks in a task-list.
 * User when signed in is allowed to edit their tasks when needed. 
-* User when signed in is allowed to delete their tasks when needed.
+* User when signed in is allowed to delete their tasks when no longer needed.
 
 
 # Bonus Features
